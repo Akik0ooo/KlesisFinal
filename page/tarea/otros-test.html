@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Quizzies Klesis | Klesis</title>
+    <link rel="stylesheet" href="../../css/styles.css" />
+    <script defer src="../../js/storage.js"></script>
+    <script defer src="../../js/main.js"></script>
+    <script defer src="../../js/minor_flash_quiz.js"></script>
+  </head>
+  <body data-base-path="../../" data-require-segment="minor">
+    <header>
+      <nav class="nav" aria-label="Principal">
+        <a class="nav__brand" href="../../index.html">
+          <span class="nav__brand-badge" aria-hidden="true">K</span>
+          Klesis
+        </a>
+        <div class="nav__links" role="list">
+          <a href="../auth/segment.html">Autenticación</a>
+          <a href="otros-test.html" aria-current="page">Quizzies</a>
+          <a href="../soporte/atencion.html">Zona segura</a>
+        </div>
+        <div class="nav__actions">
+          <div class="nav__dropdown" data-dropdown>
+            <button
+              class="btn btn--outline nav__dropdown-toggle"
+              type="button"
+              data-dropdown-toggle
+              aria-haspopup="true"
+              aria-expanded="false"
+              aria-controls="navExploreMenu"
+            >
+              Explorar
+              <span class="nav__dropdown-icon" aria-hidden="true">▾</span>
+            </button>
+            <div class="nav__dropdown-menu hidden" id="navExploreMenu" role="menu" data-dropdown-menu>
+              <a role="menuitem" href="otros-test.html">Quizzies activos</a>
+              <a role="menuitem" href="../soporte/atencion.html">Contactar tutor</a>
+              <a role="menuitem" href="../auth/login_menor.html">Cambiar de cuenta</a>
+            </div>
+          </div>
+          <a class="btn btn--minor" href="../auth/register_menor.html">Invitar a un amigo</a>
+        </div>
+      </nav>
+    </header>
+
+    <div class="page-search">
+      <form class="page-search__form" data-global-search>
+        <label class="sr-only" for="quizziesSearchInput">Buscar en Klesis</label>
+        <input
+          class="page-search__input"
+          type="search"
+          id="quizziesSearchInput"
+          name="q"
+          placeholder="Busca carreras, misiones o soporte"
+          autocomplete="off"
+        />
+        <button class="btn btn--primary page-search__button" type="submit">Buscar</button>
+      </form>
+      <div class="page-search__results hidden" data-global-search-results aria-live="polite"></div>
+    </div>
+
+    <main class="layout-page" style="max-width: 980px">
+      <section class="hero hero--playful" style="margin-bottom: 2.5rem">
+        <div>
+          <span class="hero__badge hero__badge--minor">Quizzies Klesis</span>
+          <h1 class="hero__title">Aventuras interactivas para descubrir tu vocación.</h1>
+          <p class="hero__subtitle">
+            Elige desafíos rápidos, historias interactivas y trivias que te ayudan a conocer tus talentos. Cada quiz tiene música, colores y recompensas coleccionables.
+          </p>
+          <div class="hero__actions">
+            <a class="btn btn--minor" href="#quizzies-gallery">Ver todos los quizzies</a>
+          </div>
+        </div>
+        <aside class="hero__card card--playful">
+          <h2 class="feature-card__title">Así funcionan</h2>
+          <ul class="supporting-card__list">
+            <li>Cada misión dura entre 5 y 10 minutos.</li>
+            <li>Las respuestas quedan guardadas para tu tutor.</li>
+            <li>No hay foros ni mensajes con adultos.</li>
+          </ul>
+        </aside>
+      </section>
+
+      <section id="quizzies-gallery" class="quizzies-gallery">
+        <header class="quizzies-gallery__header">
+          <h2>Quizzies listos para jugar</h2>
+          <p>Explora tests cortos con animaciones, música suave y recompensas. Cada tarjeta te lleva directo a la aventura que más te llame.</p>
+        </header>
+        <div class="quizzies-grid">
+          <article class="quiz-card quiz-card--sunrise">
+            <div class="quiz-card__emoji" aria-hidden="true">✨</div>
+            <h3 class="quiz-card__title">Superpoder vocacional</h3>
+            <p class="quiz-card__copy">Radar visual para descubrir si brillas en creatividad, ciencia, ayuda social o liderazgo.</p>
+            <a class="quiz-card__link" href="intereses.html">Ingresar</a>
+          </article>
+          <article class="quiz-card quiz-card--ocean">
+            <div class="quiz-card__emoji" aria-hidden="true">🧭</div>
+            <h3 class="quiz-card__title">Test de intereses</h3>
+            <p class="quiz-card__copy">Explora en minutos tus talentos favoritos y recibe un mapa de áreas para seguir descubriendo.</p>
+            <a class="quiz-card__link" href="intereses.html">Comenzar</a>
+          </article>
+          <article class="quiz-card quiz-card--cosmic">
+            <div class="quiz-card__emoji" aria-hidden="true">🎨</div>
+            <h3 class="quiz-card__title">Mood creativo</h3>
+            <p class="quiz-card__copy">Elige colores, ritmos y personajes para crear tu misión artística del día.</p>
+            <a class="quiz-card__link" href="#mood">Abrir</a>
+          </article>
+          <article class="quiz-card quiz-card--mint">
+            <div class="quiz-card__emoji" aria-hidden="true">🧠</div>
+            <h3 class="quiz-card__title">Trivia 5 minutos</h3>
+            <p class="quiz-card__copy">Preguntas sorpresa con pistas visuales. Gana monedas y compártelas con tu tutor.</p>
+            <a class="quiz-card__link" href="quizzrapido.html#flash-app">Responder</a>
+          </article>
+          <article class="quiz-card quiz-card--candy">
+            <div class="quiz-card__emoji" aria-hidden="true">💬</div>
+            <h3 class="quiz-card__title">Historias interactivas</h3>
+            <p class="quiz-card__copy">Escoge qué hace el protagonista y desbloquea finales alternativos.</p>
+            <a class="quiz-card__link" href="#story-mode">Explorar</a>
+          </article>
+          <article class="quiz-card quiz-card--sunset">
+            <div class="quiz-card__emoji" aria-hidden="true">🌱</div>
+            <h3 class="quiz-card__title">Reto bienestar</h3>
+            <p class="quiz-card__copy">Mini-checklist para medir tu energía, tus descansos y tu ánimo creativo.</p>
+            <a class="quiz-card__link" href="#wellbeing">Empezar</a>
+          </article>
+        </div>
+      </section>
+
+    </main>
+
+    <footer>
+      <div class="footer__grid">
+        <div>
+          <div class="footer__brand">Klesis</div>
+          <p>Construimos rutas vocacionales seguras para cada etapa.</p>
+        </div>
+        <div class="footer__column">
+          <div class="footer__title">Plataforma</div>
+          <ul class="footer__list">
+            <li><a href="../auth/segment.html">Crear cuenta</a></li>
+            <li><a href="../auth/login_menor.html">Ingresar menor</a></li>
+          </ul>
+        </div>
+        <div class="footer__column">
+          <div class="footer__title">Recursos</div>
+          <ul class="footer__list">
+            <li><a href="otros-test.html">Quizzies</a></li>
+            <li><a href="../soporte/atencion.html">Zona segura</a></li>
+            <li><a href="../auth/login_menor.html">Cambiar de cuenta</a></li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
